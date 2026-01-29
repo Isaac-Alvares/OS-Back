@@ -1,0 +1,15 @@
+com\ordemservico\config\FileUploadConfig.class
+com\ordemservico\dto\OrdemServicoDTO.class
+com\ordemservico\repository\ItemOrdemRepository.class
+com\ordemservico\dto\ItemOrdemDTO.class
+com\ordemservico\service\ImagemService.class
+com\ordemservico\OrdemServicoApplication.class
+com\ordemservico\controller\ImagemController.class
+com\ordemservico\controller\OrdemServicoController.class
+com\ordemservico\service\OrdemServicoService.class
+com\ordemservico\domain\entity\ItemOrdem.class
+com\ordemservico\config\CorsConfig.class
+com\ordemservico\domain\entity\OrdemServico.class
+com\ordemservico\repository\OrdemServicoRepository.class
+com\ordemservico\service\PdfService.class
+com\ordemservico\domain\enums\TipoCrop.class

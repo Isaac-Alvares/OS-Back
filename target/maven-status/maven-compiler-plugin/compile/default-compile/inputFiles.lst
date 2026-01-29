@@ -1,0 +1,15 @@
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\domain\enums\TipoCrop.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\repository\ItemOrdemRepository.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\dto\ItemOrdemDTO.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\dto\OrdemServicoDTO.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\OrdemServicoApplication.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\domain\entity\ItemOrdem.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\domain\entity\OrdemServico.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\service\ImagemService.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\service\OrdemServicoService.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\service\PdfService.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\config\CorsConfig.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\repository\OrdemServicoRepository.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\controller\ImagemController.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\controller\OrdemServicoController.java
+C:\Users\isaac\Downloads\ordem-servico-web-corrigido\ordem-servico-web\ordem-servico-backend\src\main\java\com\ordemservico\config\FileUploadConfig.java
